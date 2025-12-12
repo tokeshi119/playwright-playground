@@ -193,7 +193,8 @@ await page.waitForTimeout(1000);
 ## 🎯 練習課題
 
 ### 課題1: Wikipedia検索
-`WikipediaSearchPage.ts` を作成し、Wikipedia で検索を行うシナリオを実装してみましょう。
+1. `src/page-objects/WikipediaSearchPage.ts` を作成し、WikipediaページのPage Objectを実装してみましょう。
+2. `src/scenarios/searchWikipedia.ts` を作成し、Wikipedia で検索を行うシナリオを実装してみましょう。
 
 ### 課題2: フォーム入力
 複数のフィールドを持つフォームを操作する Page Object を作成してみましょう。
