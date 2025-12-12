@@ -1,0 +1,31 @@
+{
+  "name": "playwright-learning",
+  "version": "1.0.0",
+  "description": "Playwright自動化学習用プロジェクト - Page Object Pattern と CDP接続を学ぶ",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node --loader ts-node/esm src/index.ts",
+    "scenario:google": "node --loader ts-node/esm src/scenarios/searchGoogle.ts",
+    "scenario:login": "node --loader ts-node/esm src/scenarios/loginScenario.ts"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "learning",
+    "page-object-pattern"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chrome-launcher": "^1.1.2",
+    "playwright-core": "^1.51.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.2"
+  }
+}
+
