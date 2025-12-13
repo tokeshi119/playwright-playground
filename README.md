@@ -35,9 +35,12 @@ playwright-learning/
 │   ├── page-objects/              # Page Objectパターン実装
 │   │   ├── GoogleSearchPage.ts    # Google検索ページ
 │   │   ├── GoogleSearchResultPage.ts # 検索結果ページ
+│   │   ├── WikipediaSearchPage.ts # Wikipedia検索ページ
+│   │   ├── WikipediaSearchResultPage.ts # Wikipedia検索結果ページ
 │   │   └── SampleLoginPage.ts     # ログインページサンプル
 │   ├── scenarios/                 # シナリオ（ワークフロー）
 │   │   ├── searchGoogle.ts        # Google検索シナリオ
+│   │   ├── searchWiipedia.ts      # Wikipedia検索シナリオ
 │   │   └── loginScenario.ts       # ログインシナリオ
 │   ├── utils/                     # ユーティリティ
 │   │   └── waitUtils.ts           # 待機処理
@@ -59,6 +62,18 @@ npm run scenario:google
 
 ```bash
 npm run scenario:google "TypeScript tutorial"
+```
+
+### Wikipedia検索シナリオ
+
+```bash
+npm run scenario:wikipedia
+```
+
+または、検索キーワードを指定:
+
+```bash
+npm run scenario:wikipedia "Playwright"
 ```
 
 ### ログインシナリオ
@@ -192,9 +207,14 @@ await page.waitForTimeout(1000);
 
 ## 🎯 練習課題
 
-### 課題1: Wikipedia検索
-1. `src/page-objects/WikipediaSearchPage.ts` を作成し、WikipediaページのPage Objectを実装してみましょう。
-2. `src/scenarios/searchWikipedia.ts` を作成し、Wikipedia で検索を行うシナリオを実装してみましょう。
+### 課題1: Wikipedia検索 ✅ (実装済み)
+1. `src/page-objects/WikipediaSearchPage.ts` - WikipediaページのPage Object
+2. `src/scenarios/searchWiipedia.ts` - Wikipedia検索シナリオ
+
+実行:
+```bash
+npm run scenario:wikipedia
+```
 
 ### 課題2: フォーム入力
 複数のフィールドを持つフォームを操作する Page Object を作成してみましょう。
